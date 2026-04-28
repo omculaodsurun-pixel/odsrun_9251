@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+function func(arr) {
+	for (let elem of arr) {
+		if (elem % 2 !== 0) {
+			return false;
+		}
+	}
+	return true;
+}
+console.log(func([2, 4, 6]));
+function func1(num) {
+	let str = String(num);
+	
+	for (let dig of str) {
+		if (Number(dig) % 2 === 0) {
+			return false;
+		}
+	}
+	return true;
+}
+console.log(func1(13457)); 
+function func2(arr) {
+	for (let i = 0; i < arr.length - 1; i++) {
+		if (arr[i] === arr[i + 1]) {
+			return true;
+		}
+	}
+	return false;
+}
+console.log(func2([1, 2, 2, 3]));
+    </script>
+</head>
+<body>
+    
+</body>
+</html> 

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+function calcSum(arr) {
+	let sum = 0;
+	for (let elem of arr) {
+		sum += elem;
+	}
+	return sum;
+}
+
+function calcAverage(arr) {
+	if (arr.length === 0) {
+		return 0;
+	}
+	return calcSum(arr) / arr.length;
+}
+
+function calcDivisionOfSums(arr1, arr2) {
+	return calcSum(arr1) / calcSum(arr2);
+}
+
+function calcProduct(arr) {
+	let product = 1;
+	for (let elem of arr) {
+		product *= elem;
+	}
+	return product;
+}
+console.log(calcAverage([1, 2, 3, 4]));
+console.log(calcDivisionOfSums([1, 2], [3, 3]));
+console.log(calcProduct([2, 3, 4]));
+    </script>
+</head>
+<body>
+    
+</body>
+</html> 
